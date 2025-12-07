@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="12.2.0" />
+	  <ProjectReference Include="..\HexagonalExample2.Domain\HexagonalExample2.Domain.csproj">
+		  <PrivateAssets>all</PrivateAssets>
+	  </ProjectReference>
+  </ItemGroup>
+
+</Project>

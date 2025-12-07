@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/HexagonalExample2.Application/HexagonalExample2.Application.csproj" />
+    <Project Path="Core/HexagonalExample2.Domain/HexagonalExample2.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Hosts/">
+    <Project Path="Hosts/HexagonalExample2.ApiHost/HexagonalExample2.ApiHost.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Infrastructure/HexagonalExample2.Persistence/HexagonalExample2.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Presentation/HexagonalExample2.WebApi/HexagonalExample2.WebApi.csproj" />
+  </Folder>
+</Solution>
